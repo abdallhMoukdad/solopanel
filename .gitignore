@@ -15,6 +15,9 @@ dist/
 build/
 .next/
 .nuxt/
+*.tsbuildinfo
+frontend/vite.config.js
+frontend/vite.config.d.ts
 
 # Go
 bin/

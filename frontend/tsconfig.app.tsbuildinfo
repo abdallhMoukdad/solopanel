@@ -1,1 +1,0 @@
-{"root":["./src/App.tsx","./src/main.tsx","./src/types.ts","./src/components/AppLayout.tsx","./src/components/ProtectedRoute.tsx","./src/context/AuthContext.tsx","./src/context/auth-context.ts","./src/context/useAuth.ts","./src/lib/api.ts","./src/lib/date.ts","./src/pages/DashboardPage.tsx","./src/pages/LoginPage.tsx","./src/pages/SitePage.tsx"],"version":"5.9.3"}
