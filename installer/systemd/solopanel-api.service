@@ -1,0 +1,18 @@
+[Unit]
+Description=SoloPanel API
+After=network.target postgresql.service
+Wants=postgresql.service
+
+[Service]
+Type=simple
+User=panel
+Group=panel
+WorkingDirectory=/opt/solopanel
+EnvironmentFile=/etc/solopanel/panel.env
+ExecStart=/opt/solopanel/panel-api
+Restart=on-failure
+RestartSec=5
+LimitNOFILE=65535
+
+[Install]
+WantedBy=multi-user.target

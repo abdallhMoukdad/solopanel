@@ -1,0 +1,2 @@
+ALTER TABLE backups
+  ADD COLUMN IF NOT EXISTS last_artifact TEXT;

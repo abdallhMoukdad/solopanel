@@ -1,0 +1,15 @@
+[Unit]
+Description=SoloPanel Node app - {{ .SiteName }}
+After=network.target
+
+[Service]
+Type=simple
+User={{ .UnixUser }}
+WorkingDirectory={{ .CurrentPath }}
+EnvironmentFile={{ .SharedPath }}/env
+ExecStart=/usr/bin/node {{ .StartCommand }}
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

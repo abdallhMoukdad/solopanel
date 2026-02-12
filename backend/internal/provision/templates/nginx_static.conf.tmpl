@@ -1,0 +1,14 @@
+server {
+  listen 80;
+  server_name {{ .Domain }};
+
+  root {{ .CurrentPath }}/public;
+  index index.html;
+
+  location / {
+    try_files $uri $uri/ /index.html;
+  }
+
+  access_log /var/log/panel/{{ .SiteName }}/nginx-access.log;
+  error_log /var/log/panel/{{ .SiteName }}/nginx-error.log;
+}

@@ -1,0 +1,8 @@
+CREATE TABLE IF NOT EXISTS env_vars (
+  id BIGSERIAL PRIMARY KEY,
+  site_id BIGINT NOT NULL REFERENCES sites(id) ON DELETE CASCADE,
+  key TEXT NOT NULL,
+  value_encrypted TEXT NOT NULL,
+  updated_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+  UNIQUE (site_id, key)
+);

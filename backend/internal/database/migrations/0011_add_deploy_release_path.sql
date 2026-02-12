@@ -1,0 +1,1 @@
+ALTER TABLE deploys ADD COLUMN IF NOT EXISTS release_path TEXT;
