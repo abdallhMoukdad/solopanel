@@ -83,11 +83,18 @@ Apply these before checking any item as complete:
 - [x] DX: commands and setup remain simple for first-time contributors
 
 ## Deferred For Next Session (Network-Dependent)
-- [ ] Run installer matrix in Docker mode with real images (`PANEL_INSTALL_MATRIX_MODE=docker make installer-matrix`)
-- [ ] Run Ubuntu 22/24 + RHEL verification on fresh VPS images (online)
-- [ ] Publish release artifacts and validate install from remote repo
+- [ ] Run installer matrix in Docker mode with real images (`PANEL_INSTALL_MATRIX_MODE=docker make installer-matrix`) — issue #1
+- [ ] Run Ubuntu 22/24 + RHEL verification on fresh VPS images (online) — issue #2
+- [ ] Publish release artifacts and validate install from remote repo — issue #4
 
 ## Next 3 Tasks (Recommended)
 - [x] Run Ubuntu 22/24 + RHEL installer verification matrix (offline dry-run mode)
 - [x] Add production-ready secrets manager integration option (`_FILE` / `_CMD`)
-- [ ] Add resource limits and per-site quotas (CPU/RAM/disk)
+- [ ] Add resource limits and per-site quotas (CPU/RAM/disk) — issue #3
+
+## Roadmap Issues Created
+- [x] #1 Run installer matrix in Docker mode
+- [x] #2 Validate installer on fresh VPS images
+- [x] #3 Add per-site resource limits (CPU, RAM, disk)
+- [x] #4 Publish release artifacts and remote install verification
+- [x] #5 Add first-class secrets provider integrations
